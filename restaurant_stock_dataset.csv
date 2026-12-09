@@ -1,0 +1,206 @@
+batch_id,ingredient,category,quantity,expiry_date,date_type
+B031,White fish,fish,15,2026-12-04,use by
+B007,Minced beef,meat,34,2026-11-28,use by
+B024,Bacon,meat,22,2026-12-04,use by
+B107,Bananas,produce,21,2026-11-29,best before
+B006,Minced beef,meat,33,2026-11-27,use by
+B135,Bread rolls,bakery,47,2026-12-04,best before
+B166,Sugar,dry goods,35,2027-03-18,best before
+B057,Butter,dairy,30,2027-01-11,best before
+B168,Sugar,dry goods,23,2027-03-18,best before
+B089,Tomatoes,produce,35,2026-11-30,best before
+B169,Lentils,dry goods,10,2027-05-01,best before
+B128,Carrots,produce,22,2026-12-16,best before
+B053,Yoghurt,dairy,26,2026-11-29,use by
+B087,Tomatoes,produce,25,2026-12-08,best before
+B181,Baked beans,tinned,41,2027-11-21,best before
+B132,Carrots,produce,32,2026-12-04,best before
+B055,Yoghurt,dairy,15,2026-11-27,use by
+B159,Flour,dry goods,31,2027-03-07,best before
+B202,Fresh pasta,chilled,14,2026-12-01,use by
+B115,Strawberries,produce,8,2026-11-28,best before
+B084,Spinach,produce,20,2026-12-06,best before
+B062,Cheddar,dairy,8,2026-12-29,best before
+B203,Fresh pasta,chilled,8,2026-11-28,use by
+B033,White fish,fish,21,2026-12-03,use by
+B126,Onions,produce,55,2026-12-19,best before
+B158,Flour,dry goods,47,2027-05-25,best before
+B155,Pasta,dry goods,58,2027-09-17,best before
+B124,Onions,produce,21,2026-12-30,best before
+B050,Cream,dairy,15,2026-12-05,use by
+B171,Lentils,dry goods,27,2027-11-15,best before
+B167,Sugar,dry goods,19,2028-02-12,best before
+B121,Potatoes,produce,76,2026-12-29,best before
+B082,Spinach,produce,16,2026-12-06,best before
+B054,Yoghurt,dairy,24,2026-12-07,use by
+B111,Strawberries,produce,20,2026-11-28,best before
+B205,Fresh pasta,chilled,19,2026-11-27,use by
+B047,Cream,dairy,20,2026-12-01,use by
+B085,Tomatoes,produce,19,2026-11-29,best before
+B204,Fresh pasta,chilled,17,2026-11-27,use by
+B130,Carrots,produce,28,2026-12-04,best before
+B120,Potatoes,produce,20,2026-12-24,best before
+B018,Sausages,meat,20,2026-11-27,use by
+B157,Pasta,dry goods,27,2027-01-24,best before
+B078,Lettuce,produce,12,2026-12-01,best before
+B170,Lentils,dry goods,20,2027-05-23,best before
+B152,Pasta,dry goods,59,2027-02-19,best before
+B073,Eggs,dairy,48,2026-12-06,best before
+B097,Mushrooms,produce,6,2026-12-05,best before
+B116,Potatoes,produce,53,2026-12-06,best before
+B025,Bacon,meat,10,2026-12-03,use by
+B038,Prawns,fish,14,2026-11-28,use by
+B154,Pasta,dry goods,58,2027-07-28,best before
+B058,Butter,dairy,25,2026-12-29,best before
+B051,Cream,dairy,8,2026-12-02,use by
+B172,Lentils,dry goods,33,2028-01-27,best before
+B023,Bacon,meat,19,2026-12-09,use by
+B162,Flour,dry goods,42,2027-08-14,best before
+B127,Carrots,produce,49,2026-12-04,best before
+B191,Orange juice,drinks,28,2026-12-01,use by
+B030,Salmon,fish,24,2026-11-27,use by
+B179,Tinned tomatoes,tinned,42,2028-03-16,best before
+B013,Lamb,meat,14,2026-12-01,use by
+B184,Baked beans,tinned,49,2028-06-24,best before
+B156,Pasta,dry goods,47,2027-05-14,best before
+B198,Hummus,chilled,16,2026-12-10,use by
+B142,Sliced bread,bakery,20,2026-12-02,best before
+B200,Fresh pasta,chilled,13,2026-12-08,use by
+B043,Milk,dairy,44,2026-11-28,use by
+B065,Cheddar,dairy,14,2026-12-12,best before
+B165,Sugar,dry goods,33,2027-11-18,best before
+B160,Flour,dry goods,33,2027-05-21,best before
+B153,Pasta,dry goods,45,2027-12-17,best before
+B029,Salmon,fish,21,2026-11-30,use by
+B095,Mushrooms,produce,6,2026-12-01,best before
+B183,Baked beans,tinned,49,2028-01-18,best before
+B199,Hummus,chilled,6,2026-11-27,use by
+B185,Cooking oil,dry goods,16,2027-03-08,best before
+B112,Strawberries,produce,14,2026-11-29,best before
+B146,Tortilla wraps,bakery,16,2026-12-15,best before
+B090,Cucumber,produce,24,2026-12-07,best before
+B143,Tortilla wraps,bakery,17,2026-12-07,best before
+B059,Butter,dairy,13,2026-12-23,best before
+B129,Carrots,produce,50,2026-12-14,best before
+B104,Peppers,produce,12,2026-11-27,best before
+B148,Rice,dry goods,27,2027-06-26,best before
+B072,Eggs,dairy,38,2026-12-04,best before
+B193,Orange juice,drinks,11,2026-12-03,use by
+B064,Cheddar,dairy,10,2026-12-05,best before
+B061,Butter,dairy,24,2027-01-06,best before
+B175,Tinned tomatoes,tinned,28,2028-06-15,best before
+B016,Sausages,meat,26,2026-11-27,use by
+B117,Potatoes,produce,37,2026-12-06,best before
+B110,Bananas,produce,13,2026-12-02,best before
+B178,Tinned tomatoes,tinned,57,2027-05-16,best before
+B034,White fish,fish,12,2026-11-27,use by
+B136,Bread rolls,bakery,26,2026-12-03,best before
+B177,Tinned tomatoes,tinned,21,2027-09-18,best before
+B094,Mushrooms,produce,14,2026-12-06,best before
+B102,Peppers,produce,24,2026-12-09,best before
+B063,Cheddar,dairy,25,2026-12-17,best before
+B201,Fresh pasta,chilled,9,2026-12-11,use by
+B014,Lamb,meat,16,2026-11-30,use by
+B017,Sausages,meat,12,2026-11-28,use by
+B032,White fish,fish,9,2026-12-02,use by
+B163,Flour,dry goods,16,2027-01-16,best before
+B190,Cooking oil,dry goods,18,2027-05-15,best before
+B020,Sausages,meat,19,2026-11-30,use by
+B069,Mozzarella,dairy,23,2026-12-03,use by
+B028,Salmon,fish,20,2026-11-27,use by
+B039,Prawns,fish,17,2026-11-27,use by
+B119,Potatoes,produce,33,2026-12-04,best before
+B009,Minced beef,meat,29,2026-12-05,use by
+B048,Cream,dairy,18,2026-11-27,use by
+B108,Bananas,produce,20,2026-12-06,best before
+B001,Chicken breast,meat,26,2026-12-01,use by
+B099,Mushrooms,produce,13,2026-12-07,best before
+B083,Spinach,produce,5,2026-12-01,best before
+B180,Baked beans,tinned,39,2027-06-26,best before
+B113,Strawberries,produce,10,2026-11-28,best before
+B176,Tinned tomatoes,tinned,42,2027-02-04,best before
+B066,Mozzarella,dairy,9,2026-12-10,use by
+B015,Lamb,meat,19,2026-12-01,use by
+B114,Strawberries,produce,20,2026-11-30,best before
+B004,Chicken breast,meat,38,2026-12-03,use by
+B021,Bacon,meat,12,2026-12-02,use by
+B019,Sausages,meat,27,2026-12-07,use by
+B070,Eggs,dairy,64,2026-12-18,best before
+B081,Spinach,produce,7,2026-11-30,best before
+B046,Milk,dairy,46,2026-12-04,use by
+B008,Minced beef,meat,17,2026-11-28,use by
+B044,Milk,dairy,46,2026-11-30,use by
+B189,Cooking oil,dry goods,21,2027-01-25,best before
+B109,Bananas,produce,13,2026-12-03,best before
+B123,Onions,produce,70,2026-12-07,best before
+B003,Chicken breast,meat,38,2026-12-05,use by
+B145,Tortilla wraps,bakery,28,2026-12-07,best before
+B151,Rice,dry goods,49,2027-06-23,best before
+B035,White fish,fish,15,2026-11-27,use by
+B196,Hummus,chilled,18,2026-12-02,use by
+B074,Eggs,dairy,56,2026-12-20,best before
+B139,Sliced bread,bakery,25,2026-11-29,best before
+B076,Lettuce,produce,17,2026-11-28,best before
+B075,Eggs,dairy,89,2026-12-17,best before
+B042,Prawns,fish,6,2026-12-04,use by
+B187,Cooking oil,dry goods,8,2027-09-16,best before
+B011,Lamb,meat,22,2026-12-05,use by
+B188,Cooking oil,dry goods,25,2027-05-09,best before
+B067,Mozzarella,dairy,19,2026-12-05,use by
+B192,Orange juice,drinks,15,2026-12-10,use by
+B086,Tomatoes,produce,20,2026-12-02,best before
+B100,Peppers,produce,23,2026-12-08,best before
+B037,Prawns,fish,13,2026-11-27,use by
+B174,Tinned tomatoes,tinned,27,2028-03-20,best before
+B027,Salmon,fish,24,2026-11-28,use by
+B131,Carrots,produce,33,2026-12-04,best before
+B186,Cooking oil,dry goods,15,2027-07-14,best before
+B133,Bread rolls,bakery,28,2026-11-27,best before
+B138,Bread rolls,bakery,60,2026-12-03,best before
+B098,Mushrooms,produce,14,2026-11-27,best before
+B101,Peppers,produce,8,2026-11-30,best before
+B012,Lamb,meat,23,2026-12-06,use by
+B147,Tortilla wraps,bakery,22,2026-12-12,best before
+B079,Lettuce,produce,14,2026-11-29,best before
+B150,Rice,dry goods,42,2027-02-09,best before
+B056,Yoghurt,dairy,33,2026-12-05,use by
+B137,Bread rolls,bakery,42,2026-12-05,best before
+B005,Minced beef,meat,23,2026-11-27,use by
+B026,Salmon,fish,11,2026-11-27,use by
+B036,White fish,fish,22,2026-12-03,use by
+B068,Mozzarella,dairy,8,2026-12-09,use by
+B140,Sliced bread,bakery,33,2026-12-03,best before
+B197,Hummus,chilled,11,2026-11-29,use by
+B077,Lettuce,produce,21,2026-11-29,best before
+B022,Bacon,meat,17,2026-11-29,use by
+B045,Milk,dairy,27,2026-12-03,use by
+B194,Orange juice,drinks,26,2026-12-01,use by
+B010,Minced beef,meat,13,2026-12-04,use by
+B105,Peppers,produce,13,2026-12-09,best before
+B134,Bread rolls,bakery,36,2026-12-04,best before
+B091,Cucumber,produce,21,2026-12-06,best before
+B002,Chicken breast,meat,30,2026-11-28,use by
+B125,Onions,produce,30,2026-12-19,best before
+B040,Prawns,fish,11,2026-11-28,use by
+B106,Bananas,produce,21,2026-12-03,best before
+B161,Flour,dry goods,37,2026-12-29,best before
+B041,Prawns,fish,13,2026-11-30,use by
+B049,Cream,dairy,6,2026-12-01,use by
+B080,Spinach,produce,8,2026-12-06,best before
+B149,Rice,dry goods,55,2027-10-14,best before
+B173,Lentils,dry goods,15,2027-12-29,best before
+B122,Onions,produce,46,2026-12-20,best before
+B141,Sliced bread,bakery,24,2026-12-06,best before
+B195,Hummus,chilled,16,2026-12-05,use by
+B164,Sugar,dry goods,20,2027-04-25,best before
+B118,Potatoes,produce,26,2026-12-05,best before
+B092,Cucumber,produce,18,2026-11-30,best before
+B096,Mushrooms,produce,16,2026-12-04,best before
+B052,Yoghurt,dairy,32,2026-11-30,use by
+B088,Tomatoes,produce,28,2026-12-02,best before
+B071,Eggs,dairy,60,2026-12-15,best before
+B144,Tortilla wraps,bakery,28,2026-12-15,best before
+B060,Butter,dairy,23,2027-01-03,best before
+B093,Cucumber,produce,15,2026-12-02,best before
+B182,Baked beans,tinned,23,2027-12-12,best before
+B103,Peppers,produce,24,2026-12-08,best before
